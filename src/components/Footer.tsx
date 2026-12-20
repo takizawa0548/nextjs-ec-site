@@ -3,7 +3,6 @@ import Image from "next/image";
 
 // 共通フッター
 export default async function Footer() {
-  "use cache"; // 年はほぼ変わらないのでキャッシュしてプリレンダリングに含める
   const currentYear = new Date().getFullYear(); // 現在の年を取得
 
   return (
